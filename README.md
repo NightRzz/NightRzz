@@ -6,7 +6,7 @@ I'm Yuriy, a 6th-semester Computer Science student at Gdańsk University of Tech
 
 ### Expertise
 
-As a practical-minded computer science student, I focus on building a solid foundation in software engineering, with a strong emphasis on **Backend**, **Microservices**, and containerization technologies. I am detail-oriented with a strong desire to learn and tackle complex technical challenges. 
+As a practical-minded computer science student, I focus on building a solid foundation in software engineering, with a strong emphasis on **Backend**, **Microservices**, and containerization technologies. I am detail-oriented with a strong desire to learn.
 
 In my personal projects, I combine a variety of technologies from real-time public transport tracking using Python, through multiplayer games on a custom UDP server, to YouTube sentiment analyzers using powerful data streaming tools like Apache Kafka and FastAPI. I also possess knowledge and certifications in software testing and quality assurance, what my ISTQB Foundation Level certification can assure.
 
